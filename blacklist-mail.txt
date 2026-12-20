@@ -1,7 +1,7 @@
 # MikroTik central blacklist
 # Source: mail
 # Generated automatically from Fail2ban
-# Updated: 2026-12-20 06:10:01
+# Updated: 2026-12-20 08:35:01
 
 124.220.82.129
 138.68.150.1
@@ -9,7 +9,6 @@
 185.180.141.2
 185.180.141.4
 185.226.196.7
-20.14.94.1
 45.117.81.157
 45.156.128.132
 45.156.131.7
