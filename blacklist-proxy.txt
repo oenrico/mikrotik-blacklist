@@ -1,12 +1,13 @@
 # MikroTik central blacklist
 # Source: proxy
 # Generated automatically from Fail2ban
-# Updated: 2026-12-21 21:05:01
+# Updated: 2026-12-21 22:00:01
 
 193.47.62.120
 34.4.237.153
 35.207.232.166
 35.215.24.219
+35.216.62.251
 35.217.49.87
 45.148.10.16
 45.148.10.64
